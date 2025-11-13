@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit Converter</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Unit Converter</h1>
+        <h2>Length</h2>
+        <div class="container2">
+            <div class="unit">
+                <div>
+                    <input type="number" id="number">
+                </div>
+                <div class="unit1">
+                    <select name="" id="unit1" onchange="calculate()">
+                        <option value="milimeter">milimeter</option>
+                        <option value="centimeter">centimeter</option>
+                        <option value="decimeter">decimeter</option>
+                        <option value="meter">meter</option>
+                        <option value="decameter">decameter</option>
+                        <option value="hectameter">hectameter</option>
+                        <option value="kilometer">kilometer</option>
+                    </select>
+                </div> 
+            </div>
+
+
+            <div class="unit">
+                <div id="show-result">
+                    Result
+                </div>
+                <div class="unit1">
+                    <select name="" id="unit2" onchange="calculate()">
+                        <option value="milimeter">milimeter</option>
+                        <option value="centimeter">centimeter</option>
+                        <option value="decimeter">decimeter</option>
+                        <option value="meter">meter</option>
+                        <option value="decameter">decameter</option>
+                        <option value="hectameter">hectameter</option>
+                        <option value="kilometer">kilometer</option>
+                    </select>
+                </div>
+            
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
